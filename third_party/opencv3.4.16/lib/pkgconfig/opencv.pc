@@ -1,0 +1,14 @@
+# Package Information for pkg-config
+
+prefix=/home/wyh/Work/tool/opencv3.4.16/opencv-3.4.16/arm_build/build
+exec_prefix=${prefix}
+libdir=${exec_prefix}/lib
+includedir_old=${prefix}/include/opencv
+includedir_new=${prefix}/include
+
+Name: OpenCV
+Description: Open Source Computer Vision Library
+Version: 3.4.16
+Libs: -L${exec_prefix}/lib -lopencv_world
+Libs.private: -L${exec_prefix}/share/OpenCV/3rdparty/lib -llibprotobuf -llibjpeg-turbo -llibwebp -llibpng -llibjasper -lzlib -ltegra_hal -lquirc -L/home/wyh/Work/tool/ffmpeg-4.3.1/arm-build/lib -lavformat -lm -lavcodec -lswresample -lswscale -lavutil -ldl -lpthread -lrt
+Cflags: -I${includedir_old} -I${includedir_new}
